@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import HeroSlider from '../components/HeroSlider.astro';
+import AboutSection from '../components/AboutSection.astro';
+import ServicesSection from '../components/ServicesSection.astro';
+import ProductShelf from '../components/ProductShelf.astro';
+import ConsultationForm from '../components/ConsultationForm.astro';
+import RecipeCarousel from '../components/RecipeCarousel.astro';
+import ActivitiesSection from '../components/ActivitiesSection.astro';
+import Footer from '../components/Footer.astro';
+import LightboxDialog from '../components/LightboxDialog.astro';
+---
+<BaseLayout>
+<a class="skip" href="#tentang">Langsung ke isi</a>
+<Header />
+
+<main id="top">
+ <HeroSlider />
+
+ <AboutSection />
+
+ <ServicesSection />
+
+ <ProductShelf />
+
+ <ConsultationForm />
+
+ <RecipeCarousel />
+
+ <ActivitiesSection />
+</main>
+
+<Footer />
+
+<LightboxDialog />
+</BaseLayout>

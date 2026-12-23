@@ -1,0 +1,34 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  themeColor?: string;
+  lang?: string;
+}
+
+const {
+  title = 'Boduo Indonesia',
+  description = 'BODUO Indonesia menyediakan berbagai macam bahan baku minuman (beverage) berkualitas dengan harga kompetitif untuk market HOREKA.',
+  themeColor = '#3347a2',
+  lang = 'id',
+} = Astro.props;
+---
+<!DOCTYPE html>
+<html lang={lang}>
+<head>
+<meta charset="utf-8">
+<title>{title}</title>
+<meta name="claude:search" content="Landing page Boduo Indonesia, pemasok bahan baku minuman: hero slider produk, profil, layanan, slider produk selai dan sirup, form konsultasi, carousel resep, dan aktivitas Instagram. Biru dan putih, beranimasi, responsive.">
+<meta name="description" content={description}>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content={themeColor}>
+<link rel="preload" href="/fonts/metropolis-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script is:inline>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<slot />
+<script src="../scripts/main.js"></script>
+</body>
+</html>
